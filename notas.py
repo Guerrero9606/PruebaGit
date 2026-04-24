@@ -26,4 +26,5 @@ def generar_reporte(estudiantes):
         estado = "Aprobado" if prom >= 3.0 else "Reprobado"
         print(f"Estudiante: {est['nombre']} | Estado: {estado}")
 
-generar_reporte(estudiantes)
+if __name__ == "__main__":
+    generar_reporte(estudiantes)
