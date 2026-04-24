@@ -21,8 +21,7 @@ print("Prueba promedio Juan: ", calcular_promedio(estudiantes[0]['notas']))
 def generar_reporte(estudiantes):
     print("\n--- REPORTE FINAL ---\n")
     for est in estudiantes:
-        suma = sum(est['notas'])
-        prom = suma / len(est['notas'])
+        prom = calcular_promedio(est['notas'])
 
         estado = "Aprobado" if prom >= 3.0 else "Reprobado"
         print(f"Estudiante: {est['nombre']} | Estado: {estado}")
