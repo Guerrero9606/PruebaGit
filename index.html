@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script type="module">
+  import { createClient } from "https://esm.sh/@supabase/supabase-js@2";
+
+  const supabaseClient = createClient(
+    "https://wokruyihvhbkcgvlhsnk.supabase.co",
+    "sb_publishable_-3hDnV-A6JPf8ySp4NC98w_CEodELwN"
+  );
+
+  async function test() {
+    const { data, error } = await supabaseClient
+      .from("suscripciones")
+      .select("*")
+      .limit(1);
+
+    console.log({ data, error });
+  }
+
+  test();
+</script>
+</body>
+</html>
